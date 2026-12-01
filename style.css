@@ -95,7 +95,8 @@ body {
     text-align: center;
   }
 }
-/* Add this to the bottom of your existing style.css */
+
+/* Experience Page */
 .page-title {
   margin-bottom: 1.5rem;
   color: #1a1a2e;
@@ -120,4 +121,54 @@ body {
   object-fit: cover;
   border-radius: 5px;
   margin-bottom: 1rem;
+}
+
+/* Show the top of the one sheet instead of cropping the middle */
+.project-card img.pdf-thumb {
+  object-position: top;
+  border: 1px solid #e5e5e5;
+}
+
+.card-link {
+  display: inline-block;
+  margin-top: 0.5rem;
+  color: #4ea8de;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* Small bar chart for the Excel card */
+.mini-chart {
+  height: 180px;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border-radius: 5px;
+  background: #f4f7fb;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.mini-chart-title {
+  font-size: 0.85rem;
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+}
+
+.bar-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+}
+
+.bar {
+  height: 14px;
+  border-radius: 3px;
+  background: #b8c4d6;
+}
+
+.bar.best {
+  background: #4ea8de;
 }

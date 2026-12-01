@@ -15,7 +15,7 @@
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="resume.html">Resume</a></li>
-        <li><a href="experience.html">Experience</a></li>
+        <li><a href="experience.html" class="active">Experience</a></li>
         <li><a href="lor.html">LOR</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
@@ -28,25 +28,34 @@
     <p style="margin-bottom: 2rem;">Here are three key examples of my background, education, and hands-on project work that directly align with the position I am pursuing.</p>
 
     <div class="project-grid">
-      
-      <!-- Example 1 -->
+
+      <!-- Example 1: GIF (notice-me.gif is the fixed file that loops forever) -->
       <div class="project-card">
-        <img src="TylerJustVibin , MangoRaptor - Notice Me Visuals - Tylerjustvibin (480p, h264).gif" alt="Project 1 Visual">
+        <img src="notice-me.gif" alt="Notice Me cover art animation">
         <h3>Cover Art/Visuals</h3>
       </div>
 
-      <!-- Example 2 -->
+      <!-- Example 2: PDF. An img tag can't show a PDF, so show a picture of page 1 that links to the PDF -->
       <div class="project-card">
-        <img src="MarketingOneSheet.pdf" alt="Project 2 Visual">
-        <h3>Project/Role Title 2</h3>
+        <a href="MarketingOneSheet.pdf" target="_blank">
+          <img class="pdf-thumb" src="MarketingOneSheet.png" alt="Marketing One Sheet preview">
+        </a>
+        <h3>Marketing One Sheet</h3>
         <p><strong>Relevance:</strong> Highlight a specific tool, action verb, or proven success associated with this past work experience.</p>
+        <a class="card-link" href="MarketingOneSheet.pdf" target="_blank">Open full PDF</a>
       </div>
 
-      <!-- Example 3 -->
+      <!-- Example 3: Excel work. Browsers can't display .xlsx, so show the key result + a download link -->
       <div class="project-card">
-        <img src="project3.jpg" alt="Project 3 Visual">
-        <h3>Project/Role Title 3</h3>
-        <p><strong>Relevance:</strong> Detail why this specific example answers the "What's in it for me?" question for the company you are pitching.</p>
+        <div class="mini-chart" aria-label="Average completion rate by trailer variant">
+          <p class="mini-chart-title">Avg. Completion Rate by Trailer Variant</p>
+          <div class="bar-row"><span>A</span><div class="bar" style="width: 51%;"></div><span>25.7%</span></div>
+          <div class="bar-row"><span>B</span><div class="bar best" style="width: 78%;"></div><span>39.0%</span></div>
+          <div class="bar-row"><span>C</span><div class="bar" style="width: 33%;"></div><span>16.7%</span></div>
+        </div>
+        <h3>Marketing Data Analysis (Excel)</h3>
+        <p><strong>Relevance:</strong> Built pivot tables, cross-tabs, and dashboards in Excel to compare trailer performance across Instagram, TikTok, and YouTube, and to analyze streaming data across nearly 2,000 tracks. Trailer B had the highest completion rate on every platform, peaking at 47% on YouTube.</p>
+        <a class="card-link" href="Capstone-Analysis.xlsx" download>Download the Excel workbook</a>
       </div>
 
     </div>
