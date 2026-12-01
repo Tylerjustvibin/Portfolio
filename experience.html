@@ -31,32 +31,58 @@
 
       <!-- Example 1: GIF (notice-me.gif is the fixed file that loops forever) -->
       <div class="project-card">
-        <img src="notice-me.gif" alt="Notice Me cover art animation">
         <h3>Cover Art/Visuals</h3>
+        <img src="notice-me.gif" alt="Notice Me cover art animation">
       </div>
 
-      <!-- Example 2: PDF. An img tag can't show a PDF, so show a picture of page 1 that links to the PDF -->
+      <!-- Example 2: PDF. Shows a picture of page 1 that links to the full PDF -->
       <div class="project-card">
+        <h3>Marketing One Sheet</h3>
+        <p><strong>Relevance:</strong> Highlight a specific tool, action verb, or proven success associated with this past work experience.</p>
         <a href="MarketingOneSheet.pdf" target="_blank">
           <img class="pdf-thumb" src="MarketingOneSheet.png" alt="Marketing One Sheet preview">
         </a>
-        <h3>Marketing One Sheet</h3>
-        <p><strong>Relevance:</strong> Highlight a specific tool, action verb, or proven success associated with this past work experience.</p>
         <a class="card-link" href="MarketingOneSheet.pdf" target="_blank">Open full PDF</a>
       </div>
 
-      <!-- Example 3: Excel work. Browsers can't display .xlsx, so show the key result + a download link -->
+      <!-- Example 3: Excel work, rebuilt as a chart and table from the real workbook numbers -->
       <div class="project-card">
+        <h3>Marketing Data Analysis (Excel)</h3>
+        <p><strong>Relevance:</strong> Built pivot tables, cross-tabs, and dashboards in Excel to compare trailer performance across Instagram, TikTok, and YouTube, and to analyze streaming data across nearly 2,000 tracks. Trailer B had the highest completion rate on every platform, peaking at 47% on YouTube.</p>
+
         <div class="mini-chart" aria-label="Average completion rate by trailer variant">
           <p class="mini-chart-title">Avg. Completion Rate by Trailer Variant</p>
           <div class="bar-row"><span>A</span><div class="bar" style="width: 51%;"></div><span>25.7%</span></div>
           <div class="bar-row"><span>B</span><div class="bar best" style="width: 78%;"></div><span>39.0%</span></div>
           <div class="bar-row"><span>C</span><div class="bar" style="width: 33%;"></div><span>16.7%</span></div>
         </div>
-        <h3>Marketing Data Analysis (Excel)</h3>
-        <p><strong>Relevance:</strong> Built pivot tables, cross-tabs, and dashboards in Excel to compare trailer performance across Instagram, TikTok, and YouTube, and to analyze streaming data across nearly 2,000 tracks. Trailer B had the highest completion rate on every platform, peaking at 47% on YouTube.</p>
+
+        <p class="mini-chart-title">Average Audio Features by Genre Group</p>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>Genre Group</th><th>Energy</th><th>Danceability</th><th>Valence</th><th>Speechiness</th><th>Acousticness</th><th>Profile</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="genre">Classical / Jazz / Gospel / Soul</td><td>0.45</td><td>0.52</td><td>0.40</td><td>0.09</td><td>0.50</td><td><span class="spark"><i style="height:45%"></i><i style="height:52%"></i><i style="height:40%"></i><i style="height:9%"></i><i style="height:50%"></i></span></td></tr>
+              <tr><td class="genre">Electronic / Ambient / Lo-Fi</td><td>0.42</td><td>0.51</td><td>0.33</td><td>0.07</td><td>0.52</td><td><span class="spark"><i style="height:42%"></i><i style="height:51%"></i><i style="height:33%"></i><i style="height:7%"></i><i style="height:52%"></i></span></td></tr>
+              <tr><td class="genre">Latin / Afro-Caribbean</td><td>0.65</td><td>0.69</td><td>0.66</td><td>0.10</td><td>0.31</td><td><span class="spark"><i style="height:65%"></i><i style="height:69%"></i><i style="height:66%"></i><i style="height:10%"></i><i style="height:31%"></i></span></td></tr>
+              <tr><td class="genre">Middle Eastern / South Asia</td><td>0.65</td><td>0.67</td><td>0.49</td><td>0.12</td><td>0.30</td><td><span class="spark"><i style="height:65%"></i><i style="height:67%"></i><i style="height:49%"></i><i style="height:12%"></i><i style="height:30%"></i></span></td></tr>
+              <tr><td class="genre">Pop / Hip-Hop / R&amp;B</td><td>0.65</td><td>0.68</td><td>0.57</td><td>0.11</td><td>0.22</td><td><span class="spark"><i style="height:65%"></i><i style="height:68%"></i><i style="height:57%"></i><i style="height:11%"></i><i style="height:22%"></i></span></td></tr>
+              <tr><td class="genre">Rock / Indie / Punk / Metal / Country / Folk / Blues</td><td>0.67</td><td>0.55</td><td>0.53</td><td>0.06</td><td>0.23</td><td><span class="spark"><i style="height:67%"></i><i style="height:55%"></i><i style="height:53%"></i><i style="height:6%"></i><i style="height:23%"></i></span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
         <a class="card-link" href="Capstone-Analysis.xlsx" download>Download the Excel workbook</a>
       </div>
+
+            <!-- Example 4: Certificate -->
+            <div class="project-card">
+              <h3>Social Media Simternship Certification (Stukent)</h3>
+              <p><strong>Relevance:</strong> Completed Stukent's Social Media Simternship on December 7, 2025, running simulated campaigns with a real advertising budget. Gained hands-on experience tracking key performance indicators, targeting demographics to drive conversions, testing content variations across multiple social channels, and writing campaign briefs for influencers.</p>
+              <img class="pdf-thumb" src="SocialCertificate.png" alt="Stukent Social Media Simternship Certificate of Completion">
+            </div>
 
     </div>
   </main>
